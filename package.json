@@ -61,7 +61,7 @@
     "fmt": "eslint -c ./eslint.config.js --fix .",
     "lint": "eslint --cache -c ./eslint.config.js .",
     "prepare": "husky",
-    "pub": "yarn build && yarn publish && git push --follow-tags",
+    "pub": "yarn version && git push --follow-tags",
     "test": "vitest",
     "watch": "vite build --watch"
   }
